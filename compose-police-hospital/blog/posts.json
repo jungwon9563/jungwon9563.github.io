@@ -1,0 +1,26 @@
+{
+  "site": "컴포즈커피 경찰병원점",
+  "baseUrl": "https://jungwon9563.github.io/compose-police-hospital/",
+  "updated": "2026-12-24",
+  "posts": [
+    {
+      "slug": "police-hospital-station-morning-coffee-guide",
+      "path": "blog/police-hospital-station-morning-coffee-guide.html",
+      "title": "경찰병원역 1번 출구·IT벤처타워 출근길 커피 이용 안내 — 영업시간·주차 지원·메뉴 한눈에",
+      "category": "매장 이용 가이드",
+      "date": "2026-12-24",
+      "excerpt": "경찰병원역 1번 출구에서 도보 2분, IT벤처타워 1층에 있는 컴포즈커피 경찰병원점의 영업시간, 주차 지원, 패스오더, 대표 메뉴를 한눈에 정리했습니다.",
+      "image": "images/counter-menu.jpg",
+      "imageAlt": "컴포즈커피 경찰병원점 카운터와 메뉴판, 노란 벽면이 보이는 매장 전경",
+      "tags": [
+        "컴포즈커피 경찰병원점",
+        "경찰병원역 커피",
+        "경찰병원역 1번 출구",
+        "IT벤처타워 카페",
+        "송파구 중대로 카페",
+        "출근길 커피",
+        "경찰병원역 주차"
+      ]
+    }
+  ]
+}

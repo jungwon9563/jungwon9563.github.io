@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jungwon9563.github.io/compose-police-hospital/sitemap.xml

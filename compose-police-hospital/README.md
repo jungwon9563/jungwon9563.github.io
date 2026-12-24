@@ -1,0 +1,36 @@
+# 컴포즈커피 경찰병원점 — 가맹점 안내 페이지
+
+경찰병원역 1번 출구·IT벤처타워 1층에 있는 **컴포즈커피 경찰병원점**의 위치·영업시간·이용 안내를 제공하는 가맹점 안내 페이지입니다. 공식 브랜드 홈페이지가 아닙니다.
+
+- 라이브 주소: https://jungwon9563.github.io/compose-police-hospital/
+- 블로그: https://jungwon9563.github.io/compose-police-hospital/blog/
+- 첫 글: https://jungwon9563.github.io/compose-police-hospital/blog/police-hospital-station-morning-coffee-guide.html
+
+## 구조
+
+```
+index.html                     매장 안내 (메뉴·이용안내·사장님 인사·사진·오시는길·블로그 최신 글·FAQ)
+assets/style.css               홈 스타일 (레몬 옐로 햇살 카페 무드)
+favicon.svg                    자체 제작 커피컵 아이콘
+images/                        매장 사진 7장 (긴 변 1600px 웹용 JPEG)
+blog/
+  index.html                   블로그 목록 (posts.json 자동 연동 + 정적 폴백)
+  blog.css                     블로그 공통 스타일
+  posts.json                   글 목록 메타데이터 (홈·블로그 목록이 이 파일을 읽음)
+  police-hospital-station-morning-coffee-guide.html   첫 글
+sitemap.xml / robots.txt       검색엔진용
+```
+
+## 매일 블로그 글 발행 방법
+
+1. `blog/` 아래에 새 HTML 글을 추가합니다. (기존 글의 `<head>`·헤더·푸터를 복사해 사용)
+2. `blog/posts.json`의 `posts` 배열 **맨 앞**에 새 글 항목을 추가하고 `updated` 날짜를 바꿉니다.
+   - 필드: `slug`, `path`, `title`, `category`, `date`(YYYY-MM-DD), `excerpt`, `image`, `imageAlt`, `tags`
+3. `sitemap.xml`에 새 글 URL을 추가합니다.
+4. `main` 브랜치에 커밋·푸시하면 GitHub Pages가 자동 배포합니다. 홈의 최신 글 섹션과 블로그 목록은 `posts.json`에서 가장 최신 `date` 글을 자동으로 보여 줍니다.
+
+## 안내 사항
+
+- 매장 사진 `images/counter-menu.jpg`, `images/interior-wide.jpg`는 카운터의 개인 안내 스티커(무선 인터넷 접속 정보·계좌 정보) 영역을 모자이크 처리한 이미지입니다. 원본 사진을 다시 올리지 마세요.
+- 본사 공식 로고·이미지는 사용하지 않았습니다. (자체 제작 아이콘과 실제 매장 사진만 사용)
+- 푸터의 가맹점 안내 문구("본 사이트는 컴포즈커피 경찰병원점 매장의 위치·영업시간·이용 안내를 제공하는 가맹점 안내 페이지입니다. 공식 브랜드 홈페이지가 아닙니다.")는 유지해 주세요.

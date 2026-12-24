@@ -68,6 +68,10 @@ strong, b { font-family: var(--font-display); font-weight: 700; }
 .btn-ghost { background: var(--white); color: var(--ink); border-color: var(--line); box-shadow: var(--shadow-sm); }
 .btn-ghost:hover { border-color: var(--lemon-deep); background: var(--lemon-tint); }
 .btn-sm { min-height: 42px; padding: 0 18px; font-size: 15px; }
+/* 카카오톡 문의 버튼 (카카오 옐로 + 말풍선 아이콘) */
+.btn-kakao { background: #FEE500; color: #191919; border-color: #2B2418; box-shadow: 0 8px 20px rgba(120, 92, 20, 0.16); }
+.btn-kakao:hover { background: #FFEB33; box-shadow: 0 12px 26px rgba(120, 92, 20, 0.22); }
+.article-cta .btn-kakao { box-shadow: 0 8px 20px rgba(120, 92, 20, 0.28); }
 
 /* ---------- 헤더 ---------- */
 .site-header {

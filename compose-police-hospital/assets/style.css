@@ -97,6 +97,13 @@ strong, b { font-family: var(--font-display); font-weight: 700; }
 .btn-ghost:hover { border-color: var(--lemon-deep); background: var(--lemon-tint); }
 .btn-sm { min-height: 42px; padding: 0 18px; font-size: 15px; }
 .btn svg { flex: 0 0 auto; }
+/* 카카오톡 문의 버튼 (카카오 옐로 + 말풍선 아이콘) */
+.btn-kakao {
+  background: #FEE500; color: #191919; border-color: #2B2418;
+  box-shadow: 0 8px 20px rgba(120, 92, 20, 0.16);
+}
+.btn-kakao:hover { background: #FFEB33; box-shadow: 0 12px 26px rgba(120, 92, 20, 0.22); }
+.btn-kakao svg { flex: 0 0 auto; }
 
 /* ---------- 헤더 ---------- */
 .site-header {
@@ -429,6 +436,8 @@ strong, b { font-family: var(--font-display); font-weight: 700; }
 .info-list .v { display: block; font-weight: 800; font-size: 16.5px; line-height: 1.5; }
 .info-list .v small { display: block; font-weight: 500; font-size: 14px; color: var(--ink-soft); }
 .info-list a.v:hover { text-decoration: underline; text-decoration-color: var(--lemon-deep); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.info-list .ico.kakao { background: #FEE500; border-color: #E9C800; }
+.info-list .ico.kakao svg { color: #191919; }
 
 .hours-card { background: linear-gradient(160deg, #FFFBE0 0%, #FFF3A6 100%); border: 1.5px solid var(--lemon-deep); border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-md); display: flex; flex-direction: column; }
 .hours-card h3 { font-size: 21px; font-weight: 900; display: flex; align-items: center; gap: 10px; }
@@ -533,6 +542,7 @@ strong, b { font-family: var(--font-display); font-weight: 700; }
 .cta-band .btn-ghost:hover { background: #1e1a10; }
 .cta-band .btn-call { background: var(--white); color: var(--ink); box-shadow: 0 10px 24px rgba(120, 92, 20, 0.25); }
 .cta-band .btn-call:hover { background: #FFFEF7; }
+.cta-band .btn-kakao { box-shadow: 0 8px 20px rgba(120, 92, 20, 0.28); }
 
 /* ---------- 푸터 ---------- */
 .site-footer { background: linear-gradient(180deg, #FFFBE6 0%, #FFF6C9 100%); border-top: 1.5px solid var(--line); padding: 52px 0 34px; }
@@ -563,6 +573,7 @@ strong, b { font-family: var(--font-display); font-weight: 700; }
 .mobile-call a { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 42px; padding: 0 14px; border-radius: 14px; font-weight: 900; font-size: 14px; }
 .mobile-call .mc-call { background: var(--lemon); color: var(--ink); }
 .mobile-call .mc-place { background: rgba(255,255,255,.14); color: #fff; }
+.mobile-call .mc-kakao { background: #FEE500; color: #191919; box-shadow: inset 0 0 0 1.5px rgba(43,36,24,.9); }
 
 /* ---------- 등장 애니메이션 ---------- */
 .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
@@ -658,4 +669,8 @@ strong, b { font-family: var(--font-display); font-weight: 700; }
   .container { width: calc(100% - 28px); }
   .brand-sub { display: none; }
   .gallery-grid { grid-auto-rows: 120px; }
+  .mobile-call { padding: 10px 10px 10px 14px; gap: 6px; }
+  .mobile-call .mc-btns { gap: 6px; }
+  .mobile-call a { padding: 0 11px; }
+  .mobile-call .mc-text strong { font-size: 14.5px; }
 }

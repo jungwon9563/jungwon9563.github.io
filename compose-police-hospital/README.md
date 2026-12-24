@@ -5,6 +5,7 @@
 - 라이브 주소: https://jungwon9563.github.io/compose-police-hospital/
 - 블로그: https://jungwon9563.github.io/compose-police-hospital/blog/
 - 첫 글: https://jungwon9563.github.io/compose-police-hospital/blog/police-hospital-station-morning-coffee-guide.html
+- 둘째 글(시즌 소식): https://jungwon9563.github.io/compose-police-hospital/blog/yellow-holiday-december-2026.html
 
 ## 구조
 
@@ -17,7 +18,8 @@ blog/
   index.html                   블로그 목록 (posts.json 자동 연동 + 정적 폴백)
   blog.css                     블로그 공통 스타일
   posts.json                   글 목록 메타데이터 (홈·블로그 목록이 이 파일을 읽음)
-  police-hospital-station-morning-coffee-guide.html   첫 글
+  police-hospital-station-morning-coffee-guide.html   첫 글 (매장 이용 가이드)
+  yellow-holiday-december-2026.html                    둘째 글 (옐로우 홀리데이 신메뉴·세트 할인)
 sitemap.xml / robots.txt       검색엔진용
 ```
 

@@ -394,7 +394,7 @@ strong, b { font-family: var(--font-display); font-weight: 700; }
 .gallery-item.sq2 { grid-column: span 2; grid-row: span 1; }
 .gallery-item.ws { grid-column: span 4; grid-row: span 1; }
 
-.owner-in-gallery { object-position: 50% 20%; }
+.latte-in-gallery { object-position: 50% 65%; }
 
 /* 라이트박스 */
 .lightbox {

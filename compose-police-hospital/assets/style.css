@@ -611,11 +611,11 @@ strong, b { font-family: var(--font-display); font-weight: 700; }
   .hero-sticker { left: 4px; bottom: -16px; padding: 10px 14px; font-size: 13px; }
   .hero-sticker .big { font-size: 17px; }
   .hero-title { gap: 8px; margin-top: 16px; }
-  .ht-place { font-size: 13.5px; padding: 4px 13px 4px 10px; }
+  .ht-place { font-size: 14.5px; padding: 4px 14px 4px 11px; }
   .ht-walk-word { font-size: 24px; }
   .ht-walk-big { font-size: clamp(54px, 15vw, 70px); }
   .ht-sun { font-size: 18px; }
-  .ht-brand { font-size: 22px; }
+  .ht-brand { font-size: 25px; }
   .hero-lead { font-size: 16.5px; }
   .hero-cta .btn { flex: 1 1 auto; }
 

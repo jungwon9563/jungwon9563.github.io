@@ -28,10 +28,13 @@
   <meta name="twitter:description" content="평일 06:30~17:00, 경찰병원역 1번 출구 도보 2분 IT벤처타워 1층. 3,000원 구매 시 20분 주차 지원, 패스오더 이용 가능.">
   <meta name="twitter:image" content="https://jungwon9563.github.io/compose-police-hospital/images/exterior-side.jpg">
 
-  <!-- 웹폰트 : Pretendard -->
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="assets/style.css">
+  <!-- 웹폰트 : NanumSquareRound(제목·포인트) + Gowun Dodum(본문) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap">
+  <link rel="preload" href="assets/fonts/NanumSquareRoundEB.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/NanumSquareRoundB.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css?v=2">
 
   <!-- 구조화 데이터 : 매장 안내 -->
   <script type="application/ld+json">
@@ -170,7 +173,14 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <span class="hero-eyebrow"><span class="dot" aria-hidden="true"></span>서울 송파구 중대로 135 · IT벤처타워 1층</span>
-          <h1>경찰병원역 1번 출구,<br><span class="hl">도보 2분</span> 햇살 가득한<br><span class="hl">컴포즈커피</span> 경찰병원점</h1>
+          <h1 class="hero-title">
+            <span class="ht-line ht-place">경찰병원역 1번 출구</span>
+            <span class="ht-line ht-main">
+              <span class="ht-walk"><span class="ht-walk-word">도보</span><em class="ht-walk-big">2분!</em></span>
+              <span class="ht-sun">햇살 가득한</span>
+            </span>
+            <span class="ht-line ht-brand"><span class="ht-coffee">컴포즈커피</span> <span class="ht-branch">경찰병원점</span></span>
+          </h1>
           <p class="hero-lead">아침 6시 30분, 출근길에 향긋한 커피 한 잔 어떠세요? 경찰병원역 1번 출구에서 2분, IT벤처타워 1층 동관 101-4호에 있습니다.</p>
           <div class="hero-badges">
             <span class="badge lemon">
@@ -325,7 +335,7 @@
       <div class="container owner-grid">
         <figure class="owner-photo reveal">
           <span class="tape">사장님 한마디 ✨</span>
-          <img src="images/owner-smile.jpg" alt="산타핀을 달고 환하게 웃고 있는 컴포즈커피 경찰병원점 사장님" width="1200" height="1600" loading="lazy">
+          <img src="images/owner-smile.jpg?v=2" alt="산타핀을 달고 환하게 웃고 있는 컴포즈커피 경찰병원점 사장님" width="1200" height="1600" loading="lazy">
         </figure>
         <div class="owner-card reveal">
           <h2>어서 오세요,<br>경찰병원점 사장입니다.</h2>
@@ -352,15 +362,15 @@
         </div>
         <div class="gallery-grid" id="gallery">
           <figure class="gallery-item wide reveal" data-caption="카운터와 메뉴판 — 매장에서 직접 확인한 메뉴">
-            <img src="images/counter-menu.jpg" alt="컴포즈커피 경찰병원점 카운터와 위쪽 메뉴판, 노란 벽면이 보이는 전경" width="1600" height="1200" loading="lazy">
+            <img src="images/counter-menu.jpg?v=2" alt="컴포즈커피 경찰병원점 카운터와 위쪽 메뉴판, 노란 벽면이 보이는 전경" width="1600" height="1200" loading="lazy">
             <figcaption class="cap">카운터 &amp; 메뉴판</figcaption>
           </figure>
           <figure class="gallery-item tall reveal" data-caption="미소 가득한 사장님 인사">
-            <img class="owner-in-gallery" src="images/owner-smile.jpg" alt="산타핀을 달고 미소 짓는 사장님" width="1200" height="1600" loading="lazy">
+            <img class="owner-in-gallery" src="images/owner-smile.jpg?v=2" alt="산타핀을 달고 미소 짓는 사장님" width="1200" height="1600" loading="lazy">
             <figcaption class="cap">사장님 인사</figcaption>
           </figure>
           <figure class="gallery-item sq reveal" data-caption="넓은 매장 내부, 카운터와 창가 테이블">
-            <img src="images/interior-wide.jpg" alt="카운터와 창가 테이블, 따뜻한 조명이 있는 매장 내부 전경" width="1600" height="1200" loading="lazy">
+            <img src="images/interior-wide.jpg?v=2" alt="카운터와 창가 테이블, 따뜻한 조명이 있는 매장 내부 전경" width="1600" height="1200" loading="lazy">
             <figcaption class="cap">매장 내부</figcaption>
           </figure>
           <figure class="gallery-item sq reveal" data-caption="에스프레소 머신과 그라인더가 있는 바">
@@ -458,31 +468,36 @@
           <h2>매장 소식과 이용 가이드</h2>
           <p>경찰병원점의 영업시간, 주차, 메뉴 이용 팁을 블로그에 정리해 두었어요.</p>
         </div>
-        <div class="blog-latest" id="blogLatest" data-posts="blog/posts.json" data-root="./">
+        <div class="blog-widget reveal" id="blogLatest" data-posts="blog/posts.json" data-root="./">
+          <p class="blog-widget-note"><span class="pulse-dot" aria-hidden="true"></span>매일 새로운 매장 소식이 올라와요</p>
           <!-- posts.json을 바탕으로 최신 글이 자동 갱신됩니다. (아래 카드는 자바스크립트가 없을 때를 위한 기본 카드) -->
-          <article class="blog-feature">
-            <a class="blog-feature-media" href="blog/yellow-holiday-december-2026.html" tabindex="-1" aria-hidden="true">
-              <img src="images/exterior-side.jpg" alt="옐로우 홀리데이 포스터가 붙어 있는 컴포즈커피 경찰병원점의 노란 간판과 유리 외관" width="1600" height="1200" loading="lazy">
-            </a>
-            <div class="blog-feature-body">
-              <p class="blog-meta"><span class="blog-cat">시즌 소식</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
-              <h3><a href="blog/yellow-holiday-december-2026.html">2026년 12월 옐로우 홀리데이 신메뉴·세트 500원 할인 안내 (경찰병원점 이용 팁)</a></h3>
-              <p class="blog-excerpt">컴포즈커피 2026년 12월 옐로우 홀리데이 소식. 티라미수 레이어박스 세트 500원 할인 프로모션(~2026년 12월 31일)과 겨울 시즌 신메뉴 5종, 경찰병원점 이용 팁을 정리했습니다.</p>
-              <div class="blog-actions"><a class="btn btn-primary btn-sm" href="blog/yellow-holiday-december-2026.html">글 읽기 →</a></div>
-            </div>
-          </article>
-          <aside class="blog-side">
-            <div class="blog-side-card">
-              <h3>📚 블로그 전체 글 보기</h3>
-              <p>매일 새로운 매장 이용 가이드와 소식을 발행할 예정이에요. 블로그에서 전체 글을 확인해 보세요.</p>
-              <div class="mini-cta"><a class="btn btn-primary btn-sm" href="blog/index.html">블로그 가기 →</a></div>
-            </div>
-            <div class="blog-side-card">
-              <h3>☎️ 궁금한 점이 있으세요?</h3>
-              <p>영업시간·주차·주문 문의는 매장 전화로 편하게 연락 주세요.</p>
-              <div class="mini-cta"><a class="btn btn-ghost btn-sm" href="tel:0507-1417-7343">0507-1417-7343</a></div>
-            </div>
-          </aside>
+          <div class="blog-grid" id="blogGrid" data-count="2">
+            <article class="blog-card">
+              <a class="blog-card-thumb" href="blog/yellow-holiday-december-2026.html" tabindex="-1" aria-hidden="true">
+                <img src="images/exterior-side.jpg" alt="옐로우 홀리데이 포스터가 붙어 있는 컴포즈커피 경찰병원점의 노란 간판과 유리 외관" width="1600" height="1200" loading="lazy">
+              </a>
+              <div class="blog-card-body">
+                <p class="blog-meta"><span class="blog-cat">시즌 소식</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
+                <h3><a href="blog/yellow-holiday-december-2026.html">2026년 12월 옐로우 홀리데이 신메뉴·세트 500원 할인 안내 (경찰병원점 이용 팁)</a></h3>
+                <p class="blog-excerpt">컴포즈커피 2026년 12월 옐로우 홀리데이 소식. 티라미수 레이어박스 세트 500원 할인 프로모션(~2026년 12월 31일)과 겨울 시즌 신메뉴 5종, 경찰병원점 이용 팁을 정리했습니다.</p>
+                <div class="blog-actions"><a class="btn btn-primary btn-sm" href="blog/yellow-holiday-december-2026.html">읽기 <span aria-hidden="true">→</span></a></div>
+              </div>
+            </article>
+            <article class="blog-card">
+              <a class="blog-card-thumb" href="blog/police-hospital-station-morning-coffee-guide.html" tabindex="-1" aria-hidden="true">
+                <img src="images/counter-menu.jpg?v=2" alt="컴포즈커피 경찰병원점 카운터와 메뉴판, 노란 벽면이 보이는 매장 전경" width="1600" height="1200" loading="lazy">
+              </a>
+              <div class="blog-card-body">
+                <p class="blog-meta"><span class="blog-cat">매장 이용 가이드</span><time datetime="2026-12-24">2026. 12. 24.</time></p>
+                <h3><a href="blog/police-hospital-station-morning-coffee-guide.html">경찰병원역 1번 출구·IT벤처타워 출근길 커피 이용 안내 — 영업시간·주차 지원·메뉴 한눈에</a></h3>
+                <p class="blog-excerpt">경찰병원역 1번 출구에서 도보 2분, IT벤처타워 1층에 있는 컴포즈커피 경찰병원점의 영업시간, 주차 지원, 패스오더, 대표 메뉴를 한눈에 정리했습니다.</p>
+                <div class="blog-actions"><a class="btn btn-primary btn-sm" href="blog/police-hospital-station-morning-coffee-guide.html">읽기 <span aria-hidden="true">→</span></a></div>
+              </div>
+            </article>
+          </div>
+          <div class="blog-widget-foot">
+            <a class="btn btn-ghost" href="blog/index.html">전체 글 보기 <span aria-hidden="true">→</span></a>
+          </div>
         </div>
       </div>
     </section>
@@ -705,100 +720,88 @@
       if (blogLatest && typeof window.fetch === 'function') {
         var blogRoot = blogLatest.getAttribute('data-root') || './';
         var blogFeed = blogLatest.getAttribute('data-posts') || 'blog/posts.json';
+        var blogGrid = document.getElementById('blogGrid');
         fetch(blogFeed, { cache: 'no-cache' }).then(function (res) {
           return res.ok ? res.json() : null;
         }).then(function (data) {
-          if (!data || !Array.isArray(data.posts) || !data.posts.length) return;
+          if (!data || !Array.isArray(data.posts) || !data.posts.length || !blogGrid) return;
           var posts = data.posts.slice().sort(function (a, b) {
             return String(b.date || '').localeCompare(String(a.date || ''));
+          }).filter(function (p) {
+            return p && p.path && p.title;
+          }).slice(0, 4);
+          if (!posts.length) return;
+          blogGrid.innerHTML = '';
+          posts.forEach(function (post) {
+            var href = blogRoot + post.path;
+
+            var article = document.createElement('article');
+            article.className = 'blog-card';
+
+            var thumb = document.createElement('a');
+            thumb.className = 'blog-card-thumb';
+            thumb.href = href;
+            thumb.setAttribute('tabindex', '-1');
+            thumb.setAttribute('aria-hidden', 'true');
+            if (post.image) {
+              var img = document.createElement('img');
+              img.src = blogRoot + post.image;
+              img.alt = post.imageAlt || post.title;
+              img.width = 1600;
+              img.height = 1200;
+              img.loading = 'lazy';
+              thumb.appendChild(img);
+            }
+            article.appendChild(thumb);
+
+            var body = document.createElement('div');
+            body.className = 'blog-card-body';
+
+            var meta = document.createElement('p');
+            meta.className = 'blog-meta';
+            if (post.category) {
+              var cat = document.createElement('span');
+              cat.className = 'blog-cat';
+              cat.textContent = post.category;
+              meta.appendChild(cat);
+            }
+            var time = document.createElement('time');
+            time.dateTime = post.date || '';
+            time.textContent = formatDate(post.date);
+            meta.appendChild(time);
+            body.appendChild(meta);
+
+            var h3 = document.createElement('h3');
+            var link = document.createElement('a');
+            link.href = href;
+            link.textContent = post.title;
+            h3.appendChild(link);
+            body.appendChild(h3);
+
+            if (post.excerpt) {
+              var excerpt = document.createElement('p');
+              excerpt.className = 'blog-excerpt';
+              excerpt.textContent = post.excerpt;
+              body.appendChild(excerpt);
+            }
+
+            var actions = document.createElement('div');
+            actions.className = 'blog-actions';
+            var read = document.createElement('a');
+            read.className = 'btn btn-primary btn-sm';
+            read.href = href;
+            read.appendChild(document.createTextNode('읽기 '));
+            var arrow = document.createElement('span');
+            arrow.setAttribute('aria-hidden', 'true');
+            arrow.textContent = '→';
+            read.appendChild(arrow);
+            actions.appendChild(read);
+            body.appendChild(actions);
+
+            article.appendChild(body);
+            blogGrid.appendChild(article);
           });
-          var post = posts[0];
-          if (!post || !post.path || !post.title) return;
-          var href = blogRoot + post.path;
-
-          var article = document.createElement('article');
-          article.className = 'blog-feature reveal is-visible';
-
-          var media = document.createElement('a');
-          media.className = 'blog-feature-media';
-          media.href = href;
-          media.setAttribute('tabindex', '-1');
-          media.setAttribute('aria-hidden', 'true');
-          if (post.image) {
-            var img = document.createElement('img');
-            img.src = blogRoot + post.image;
-            img.alt = post.imageAlt || post.title;
-            img.width = 1600;
-            img.height = 1200;
-            img.loading = 'lazy';
-            media.appendChild(img);
-          }
-          article.appendChild(media);
-
-          var body = document.createElement('div');
-          body.className = 'blog-feature-body';
-
-          var meta = document.createElement('p');
-          meta.className = 'blog-meta';
-          if (post.category) {
-            var cat = document.createElement('span');
-            cat.className = 'blog-cat';
-            cat.textContent = post.category;
-            meta.appendChild(cat);
-          }
-          var time = document.createElement('time');
-          time.dateTime = post.date || '';
-          time.textContent = formatDate(post.date);
-          meta.appendChild(time);
-          body.appendChild(meta);
-
-          var h3 = document.createElement('h3');
-          var link = document.createElement('a');
-          link.href = href;
-          link.textContent = post.title;
-          h3.appendChild(link);
-          body.appendChild(h3);
-
-          if (post.excerpt) {
-            var excerpt = document.createElement('p');
-            excerpt.className = 'blog-excerpt';
-            excerpt.textContent = post.excerpt;
-            body.appendChild(excerpt);
-          }
-
-          var actions = document.createElement('div');
-          actions.className = 'blog-actions';
-          var read = document.createElement('a');
-          read.className = 'btn btn-primary btn-sm';
-          read.href = href;
-          read.appendChild(document.createTextNode('글 읽기 '));
-          var arrow = document.createElement('span');
-          arrow.setAttribute('aria-hidden', 'true');
-          arrow.textContent = '→';
-          read.appendChild(arrow);
-          actions.appendChild(read);
-          body.appendChild(actions);
-
-          article.appendChild(body);
-
-          var existingFeature = blogLatest.querySelector('.blog-feature');
-          if (existingFeature) blogLatest.replaceChild(article, existingFeature);
-          else blogLatest.insertBefore(article, blogLatest.firstChild);
-
-          /* 사이드 카드의 최근 글 링크도 함께 갱신 */
-          var sideList = document.getElementById('blogSideList');
-          if (sideList && posts.length > 1) {
-            sideList.innerHTML = '';
-            posts.slice(0, 5).forEach(function (p) {
-              if (!p || !p.path || !p.title) return;
-              var li = document.createElement('li');
-              var a = document.createElement('a');
-              a.href = blogRoot + p.path;
-              a.textContent = p.title;
-              li.appendChild(a);
-              sideList.appendChild(li);
-            });
-          }
+          blogGrid.setAttribute('data-count', String(posts.length));
         }).catch(function () { /* 정적 폴백 유지 */ });
       }
     })();

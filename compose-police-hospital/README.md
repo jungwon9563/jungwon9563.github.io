@@ -10,8 +10,9 @@
 ## 구조
 
 ```
-index.html                     매장 안내 (메뉴·이용안내·사장님 인사·사진·오시는길·블로그 최신 글·FAQ)
+index.html                     매장 안내 (메뉴·이용안내·사장님 인사·사진·영상·오시는길·블로그 최신 글·FAQ)
 assets/style.css               홈 스타일 (레몬 옐로 햇살 카페 무드)
+assets/shorts/                 쇼츠 영상 3편(morning·holiday·tour.mp4)과 포스터 3장(*-poster.jpg)
 favicon.svg                    자체 제작 커피컵 아이콘
 images/                        매장 사진 7장 (긴 변 1600px 웹용 JPEG)
 blog/
@@ -33,6 +34,7 @@ sitemap.xml / robots.txt       검색엔진용
 
 ## 안내 사항
 
+- 쇼츠 영상 3편은 홈의 `#shorts` 섹션(사진 갤러리 바로 아래)에 있습니다. `preload="none"`·`controls`·포스터 이미지로 걸려 있어 **자동재생하지 않으며**, 사용자가 재생 버튼을 눌러야 소리와 함께 재생됩니다. 한 영상을 재생하면 다른 영상은 자동으로 일시정지합니다.
 - 매장 사진 `images/counter-menu.jpg`, `images/interior-wide.jpg`는 카운터의 개인 안내 스티커(무선 인터넷 접속 정보·계좌 정보) 영역을 모자이크 처리한 이미지입니다. 원본 사진을 다시 올리지 마세요.
 - 본사 공식 로고·이미지는 사용하지 않았습니다. (자체 제작 아이콘과 실제 매장 사진만 사용)
 - 카카오톡 오픈채팅 링크 `https://open.kakao.com/o/s8869O2i`(단체 주문·문의)가 홈 히어로 CTA·오시는 길·하단 CTA 띠·푸터·모바일 하단 바와 블로그 글 2편 하단 문의 영역에 연결되어 있습니다. 모든 링크는 새 창(`target="_blank" rel="noopener noreferrer"`)으로 엽니다.

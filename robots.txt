@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jungwon9563.github.io/jungwon-stay/sitemap.xml
+Sitemap: https://jungwon9563.github.io/adgenie/sitemap.xml
+Sitemap: https://jungwon9563.github.io/compose-police-hospital/sitemap.xml

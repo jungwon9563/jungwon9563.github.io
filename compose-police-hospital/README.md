@@ -22,6 +22,7 @@ blog/
   police-hospital-station-morning-coffee-guide.html   첫 글 (매장 이용 가이드)
   yellow-holiday-december-2026.html                    둘째 글 (옐로우 홀리데이 신메뉴·세트 할인)
 sitemap.xml / robots.txt       검색엔진용
+rss.xml                        RSS 2.0 피드 (scripts/build_rss.py가 blog/posts.json으로 생성)
 ```
 
 ## 매일 블로그 글 발행 방법
@@ -29,7 +30,7 @@ sitemap.xml / robots.txt       검색엔진용
 1. `blog/` 아래에 새 HTML 글을 추가합니다. (기존 글의 `<head>`·헤더·푸터를 복사해 사용)
 2. `blog/posts.json`의 `posts` 배열 **맨 앞**에 새 글 항목을 추가하고 `updated` 날짜를 바꿉니다.
    - 필드: `slug`, `path`, `title`, `category`, `date`(YYYY-MM-DD), `excerpt`, `image`, `imageAlt`, `tags`
-3. `sitemap.xml`에 새 글 URL을 추가합니다.
+3. `sitemap.xml`에 새 글 URL을 추가하고, `compose-police-hospital` 폴더에서 `python3 scripts/build_rss.py`를 실행해 `rss.xml`(RSS 2.0 피드)을 갱신합니다.
 4. `main` 브랜치에 커밋·푸시하면 GitHub Pages가 자동 배포합니다. 홈의 최신 글 섹션과 블로그 목록은 `posts.json`에서 가장 최신 `date` 글을 자동으로 보여 줍니다.
 
 ## 안내 사항

@@ -1,8 +1,27 @@
 {
   "site": "컴포즈커피 경찰병원점",
   "baseUrl": "https://jungwon9563.github.io/compose-police-hospital/",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "posts": [
+    {
+      "slug": "asachu-decaf-zero-sugar-option-2026",
+      "path": "blog/asachu-decaf-zero-sugar-option-2026.html",
+      "title": "컴포즈커피 아샷추 디카페인·제로슈가 옵션 추가 — 12월 30일부터 (경찰병원점 이용 팁)",
+      "category": "메뉴 소식",
+      "date": "2026-12-25",
+      "excerpt": "컴포즈커피가 2026년 12월 30일부터 아샷추 메뉴에 디카페인·제로슈가·제로칼로리 아이스티 옵션을 추가합니다. 옵션 조합 4가지, 아샷추 가격, 주문 전 유의사항과 경찰병원점 이용 팁을 정리했습니다.",
+      "image": "images/espresso-bar.jpg",
+      "imageAlt": "에스프레소 머신과 원두 그라인더가 보이는 컴포즈커피 경찰병원점 에스프레소 바",
+      "tags": [
+        "컴포즈커피 아샷추",
+        "아샷추 디카페인",
+        "아샷추 제로슈가",
+        "컴포즈커피 제로칼로리",
+        "아샷추 가격",
+        "컴포즈커피 12월 30일",
+        "컴포즈커피 경찰병원점"
+      ]
+    },
     {
       "slug": "yellow-holiday-december-2026",
       "path": "blog/yellow-holiday-december-2026.html",

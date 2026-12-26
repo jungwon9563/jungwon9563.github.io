@@ -1,8 +1,27 @@
 {
   "site": "컴포즈커피 경찰병원점",
   "baseUrl": "https://jungwon9563.github.io/compose-police-hospital/",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "posts": [
+    {
+      "slug": "strawberry-winter-menu-2027",
+      "path": "blog/strawberry-winter-menu-2027.html",
+      "title": "컴포즈커피 생딸기 겨울 신메뉴 7종 — 2027년 1월 5일 출시·가격·2주간 200원 할인 (경찰병원점 이용 팁)",
+      "category": "메뉴 소식",
+      "date": "2026-12-26",
+      "excerpt": "컴포즈커피가 2027년 1월 5일 생딸기라떼·생딸기주스 등 겨울 신메뉴 7종을 출시합니다. 14온스 3,800원·20온스 4,700원, 출시일부터 1월 18일까지 14온스 200원 할인(3,600원) 내용과 경찰병원점 이용 팁을 정리했습니다.",
+      "image": "images/interior-wide.jpg",
+      "imageAlt": "카운터와 메뉴판, 노란 벽면이 보이는 컴포즈커피 경찰병원점 매장 내부",
+      "tags": [
+        "컴포즈커피 생딸기",
+        "생딸기라떼",
+        "생딸기주스",
+        "컴포즈커피 겨울 신메뉴",
+        "컴포즈커피 1월 신메뉴",
+        "돼지바딸기프라페",
+        "컴포즈커피 경찰병원점"
+      ]
+    },
     {
       "slug": "asachu-decaf-zero-sugar-option-2026",
       "path": "blog/asachu-decaf-zero-sugar-option-2026.html",

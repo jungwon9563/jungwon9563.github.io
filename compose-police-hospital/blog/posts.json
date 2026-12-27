@@ -1,8 +1,27 @@
 {
   "site": "컴포즈커피 경찰병원점",
   "baseUrl": "https://jungwon9563.github.io/compose-police-hospital/",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "posts": [
+    {
+      "slug": "decaf-order-guide-police-hospital",
+      "path": "blog/decaf-order-guide-police-hospital.html",
+      "title": "컴포즈커피 경찰병원점 디카페인 주문 가이드 — 변경 +1,000원·디카페인 콜드브루 3,500원·논커피 메뉴 정리",
+      "category": "매장 이용 가이드",
+      "date": "2026-12-27",
+      "excerpt": "컴포즈커피 경찰병원점의 디카페인 주문 방법을 정리했습니다. 커피 메뉴 디카페인 변경 +1,000원, 디카페인 콜드브루 3,500원, 커피가 들어가지 않은 논커피 메뉴 7종 가격과 12월 30일부터 추가되는 아샷추 디카페인 옵션, 영업시간·주차 안내까지 한눈에 확인하세요.",
+      "image": "images/espresso-prep.jpg",
+      "imageAlt": "원두 그라인더와 에스프레소 머신이 보이는 컴포즈커피 경찰병원점 바",
+      "tags": [
+        "컴포즈커피 디카페인",
+        "디카페인 변경 1000원",
+        "디카페인 콜드브루",
+        "컴포즈커피 논커피",
+        "경찰병원역 카페",
+        "컴포즈커피 경찰병원점",
+        "아샷추 디카페인"
+      ]
+    },
     {
       "slug": "strawberry-winter-menu-2027",
       "path": "blog/strawberry-winter-menu-2027.html",

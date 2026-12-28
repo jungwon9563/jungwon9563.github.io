@@ -1,8 +1,27 @@
 {
   "site": "컴포즈커피 경찰병원점",
   "baseUrl": "https://jungwon9563.github.io/compose-police-hospital/",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "posts": [
+    {
+      "slug": "compose-japan-shinjuku-store-2026",
+      "path": "blog/compose-japan-shinjuku-store-2026.html",
+      "title": "컴포즈커피 일본 1호점 신주쿠 본점 개점 — 24시간 영업·아메리카노 250엔·경찰병원점 메뉴 비교",
+      "category": "브랜드 소식",
+      "date": "2026-12-28",
+      "excerpt": "컴포즈커피가 2026년 12월 24일 일본 도쿄 신주쿠 가부키초에 일본 1호점 '신주쿠 본점'을 열었습니다. 24시간 영업, 히가시신주쿠역 A1 출구 도보 3분, 아메리카노 250엔·아샷추 490엔부터 등 현지 가격과 경찰병원점 메뉴 가격을 나란히 정리했습니다.",
+      "image": "images/it-venture-tower.jpg",
+      "imageAlt": "하늘을 배경으로 서 있는 IT벤처타워 건물 전경 — 컴포즈커피 경찰병원점이 1층에 있습니다",
+      "tags": [
+        "컴포즈커피 일본 1호점",
+        "컴포즈커피 신주쿠 본점",
+        "컴포즈커피 신주쿠",
+        "컴포즈커피 일본 진출",
+        "컴포즈커피 도쿄",
+        "경찰병원역 카페",
+        "컴포즈커피 경찰병원점"
+      ]
+    },
     {
       "slug": "decaf-order-guide-police-hospital",
       "path": "blog/decaf-order-guide-police-hospital.html",

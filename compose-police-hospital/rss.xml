@@ -6,8 +6,17 @@
     <description>경찰병원역 1번 출구·IT벤처타워에 있는 컴포즈커피 경찰병원점의 블로그입니다. 출근길 커피 이용 안내, 영업시간, 주차 지원, 메뉴 소식을 전합니다.</description>
     <language>ko</language>
     <atom:link href="https://jungwon9563.github.io/compose-police-hospital/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 09:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:30:00 +0900</lastBuildDate>
     <generator>build_rss.py</generator>
+    <item>
+      <title>컴포즈커피 일본 1호점 신주쿠 본점 개점 — 24시간 영업·아메리카노 250엔·경찰병원점 메뉴 비교</title>
+      <link>https://jungwon9563.github.io/compose-police-hospital/blog/compose-japan-shinjuku-store-2026.html</link>
+      <guid isPermaLink="true">https://jungwon9563.github.io/compose-police-hospital/blog/compose-japan-shinjuku-store-2026.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:30:00 +0900</pubDate>
+      <category>브랜드 소식</category>
+      <description>컴포즈커피가 2026년 12월 24일 일본 도쿄 신주쿠 가부키초에 일본 1호점 '신주쿠 본점'을 열었습니다. 24시간 영업, 히가시신주쿠역 A1 출구 도보 3분, 아메리카노 250엔·아샷추 490엔부터 등 현지 가격과 경찰병원점 메뉴 가격을 나란히 정리했습니다.</description>
+      <enclosure url="https://jungwon9563.github.io/compose-police-hospital/images/it-venture-tower.jpg" type="image/jpeg" length="464221" />
+    </item>
     <item>
       <title>컴포즈커피 경찰병원점 디카페인 주문 가이드 — 변경 +1,000원·디카페인 콜드브루 3,500원·논커피 메뉴 정리</title>
       <link>https://jungwon9563.github.io/compose-police-hospital/blog/decaf-order-guide-police-hospital.html</link>

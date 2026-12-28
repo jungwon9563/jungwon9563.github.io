@@ -51,7 +51,7 @@
   var messageField = document.getElementById('f-message');
   planLinks.forEach(function (link) {
     link.addEventListener('click', function () {
-      if (serviceSelect) serviceSelect.value = '올인원 노출 패키지';
+      if (serviceSelect) serviceSelect.value = '문의 전환 올인원 패키지';
       if (messageField && !messageField.value.trim()) {
         messageField.value = '관심 패키지: ' + link.getAttribute('data-plan') + '\n';
       }

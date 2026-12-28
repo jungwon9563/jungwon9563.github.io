@@ -893,3 +893,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .float-badge.bottom { left: 0; }
   .float-badge.top { right: 0; }
 }
+
+/* 선택 옵션 (단기 부스터) — 본 패키지와 분리된 박스 */
+.pay-notes + .addon-box { margin-top: 20px; border: 1.5px dashed #C9D6EE; background: #F7FAFF; border-radius: 18px; padding: 18px 22px; }
+.addon-box h4 .addon-tag { display: inline-flex; align-items: center; font-size: 12px; font-weight: 900; letter-spacing: .02em; color: #fff; background: var(--navy); padding: 4px 10px; border-radius: 999px; margin-right: 6px; }
+.addon-box li b { color: var(--navy); }

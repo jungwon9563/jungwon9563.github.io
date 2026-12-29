@@ -46,7 +46,7 @@
   .tab{
     flex:1; padding:13px 8px; border-radius:14px; border:1.5px solid var(--gold-soft);
     background:transparent; color:var(--ivory); font-family:'Gowun Dodum', sans-serif;
-    font-size:15px; letter-spacing:.02em; cursor:pointer; transition:.2s;
+    font-size:13.5px; letter-spacing:-.01em; cursor:pointer; transition:.2s; white-space:nowrap;
   }
   .tab.active{background:linear-gradient(180deg,#FFFDF9 0%, #F3ECDD 100%); color:var(--ink); border-color:var(--gold); font-weight:700;}
   .player{
@@ -75,6 +75,7 @@
     <button class="tab active" id="tabVoiced" onclick="show('voiced')">🎙 나레이션</button>
     <button class="tab" id="tabMusic" onclick="show('music')">🎹 찬양만</button>
     <button class="tab" id="tabSleep" onclick="show('sleep')">🌙 잠잘 때</button>
+    <button class="tab" id="tabAlbum" onclick="show('album')">📸 추억 앨범</button>
   </div>
 
   <div class="player">
@@ -87,10 +88,17 @@
     <video id="vSleep" controls playsinline preload="metadata" poster="poster_cover.jpg">
       <source src="sleep.mp4" type="video/mp4">
     </video>
+    <video id="vAlbum" controls playsinline preload="metadata" poster="../memory-621/poster.jpg">
+      <source src="../memory-621/album.mp4" type="video/mp4">
+    </video>
   </div>
 
-  <div class="caption">천천히 읽으며 함께 기도해 주세요<br>
-    <a href="sleep.mp3" download style="color:#C9A961;">🌙 음성만 듣기 (mp3 저장)</a><br><a href="../memory-621/" style="display:inline-block;margin-top:10px;color:#E8DCC4;border:1px solid rgba(201,169,97,.45);padding:7px 14px;border-radius:999px;text-decoration:none;font-size:13px;">📸 2026년 621구역 추억 앨범 보기</a></div>
+  <div class="caption" id="capPrayer">천천히 읽으며 함께 기도해 주세요<br>
+    <a href="sleep.mp3" download style="color:#C9A961;">🌙 음성만 듣기 (mp3 저장)</a></div>
+
+  <div class="caption" id="capAlbum" style="display:none;">2026년 한 해를 담은 추억 앨범 (왈츠 · 2분 47초)<br>
+    <a href="../memory-621/album.mp4" download="2026년_621구역_추억앨범.mp4" style="color:#C9A961;">📥 추억 영상 저장하기 (mp4)</a><br>
+    <a href="../memory-621/" style="display:inline-block;margin-top:10px;color:#E8DCC4;border:1px solid rgba(201,169,97,.45);padding:7px 14px;border-radius:999px;text-decoration:none;font-size:13px;">📸 추억 앨범 페이지로 크게 보기</a></div>
 
   <div class="foot">
     621구역 · 2027년 기도제목<br>
@@ -99,12 +107,14 @@
 
 <script>
 function show(kind){
-  var map = {voiced:['vVoiced','tabVoiced'], music:['vMusic','tabMusic'], sleep:['vSleep','tabSleep']};
+  var map = {voiced:['vVoiced','tabVoiced'], music:['vMusic','tabMusic'], sleep:['vSleep','tabSleep'], album:['vAlbum','tabAlbum']};
   for(var k in map){
     var v = document.getElementById(map[k][0]), t = document.getElementById(map[k][1]);
     if(k === kind){ v.classList.add('show'); t.classList.add('active'); }
     else { v.pause(); v.classList.remove('show'); t.classList.remove('active'); }
   }
+  document.getElementById('capPrayer').style.display = (kind === 'album') ? 'none' : 'block';
+  document.getElementById('capAlbum').style.display = (kind === 'album') ? 'block' : 'none';
 }
 </script>
 </body>

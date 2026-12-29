@@ -72,8 +72,9 @@
   </div>
 
   <div class="tabs">
-    <button class="tab active" id="tabVoiced" onclick="show('voiced')">🎙 나레이션과 함께</button>
+    <button class="tab active" id="tabVoiced" onclick="show('voiced')">🎙 나레이션</button>
     <button class="tab" id="tabMusic" onclick="show('music')">🎹 찬양만</button>
+    <button class="tab" id="tabSleep" onclick="show('sleep')">🌙 잠잘 때</button>
   </div>
 
   <div class="player">
@@ -83,9 +84,13 @@
     <video id="vMusic" controls playsinline preload="metadata" poster="poster_cover.jpg">
       <source src="music.mp4" type="video/mp4">
     </video>
+    <video id="vSleep" controls playsinline preload="metadata" poster="poster_cover.jpg">
+      <source src="sleep.mp4" type="video/mp4">
+    </video>
   </div>
 
-  <div class="caption">천천히 읽으며 함께 기도해 주세요</div>
+  <div class="caption">천천히 읽으며 함께 기도해 주세요<br>
+    <a href="sleep.mp3" download style="color:#C9A961;">🌙 음성만 듣기 (mp3 저장)</a></div>
 
   <div class="foot">
     621구역 · 2027년 기도제목<br>
@@ -94,14 +99,11 @@
 
 <script>
 function show(kind){
-  var v = document.getElementById('vVoiced'), m = document.getElementById('vMusic');
-  var tv = document.getElementById('tabVoiced'), tm = document.getElementById('tabMusic');
-  if(kind === 'voiced'){
-    m.pause(); v.classList.add('show'); m.classList.remove('show');
-    tv.classList.add('active'); tm.classList.remove('active');
-  } else {
-    v.pause(); m.classList.add('show'); v.classList.remove('show');
-    tm.classList.add('active'); tv.classList.remove('active');
+  var map = {voiced:['vVoiced','tabVoiced'], music:['vMusic','tabMusic'], sleep:['vSleep','tabSleep']};
+  for(var k in map){
+    var v = document.getElementById(map[k][0]), t = document.getElementById(map[k][1]);
+    if(k === kind){ v.classList.add('show'); t.classList.add('active'); }
+    else { v.pause(); v.classList.remove('show'); t.classList.remove('active'); }
   }
 }
 </script>

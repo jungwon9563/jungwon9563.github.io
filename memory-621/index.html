@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>2026년 621구역 추억 앨범</title>
+<style>
+  :root{--bg1:#FCF6EC;--bg2:#F3E5D2;--ink:#3E3026;--sub:#7B624E;--acc:#C68B59;--card:#FFFDF9;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    min-height:100vh;
+    background:linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 100%);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    display:flex;flex-direction:column;align-items:center;
+    padding:28px 18px 42px;
+  }
+  .wrap{width:100%;max-width:460px;text-align:center;}
+  .badge{
+    display:inline-block;background:#D6986C;color:#FFFDF9;
+    font-size:12px;font-weight:700;letter-spacing:.08em;
+    padding:6px 16px;border-radius:999px;margin-bottom:14px;
+  }
+  h1{font-size:28px;line-height:1.25;letter-spacing:-.02em;margin-bottom:8px;font-weight:800;}
+  .sub{font-size:14px;color:var(--sub);line-height:1.6;margin-bottom:22px;}
+  .player{
+    background:var(--card);border-radius:22px;padding:12px;
+    box-shadow:0 16px 40px rgba(102,72,44,.14);
+    border:1px solid rgba(198,139,89,.22);
+    margin-bottom:18px;
+  }
+  video{
+    width:100%;display:block;border-radius:14px;background:#F3ECE2;
+    aspect-ratio:9/16;object-fit:contain;
+  }
+  .meta{font-size:12px;color:#8D735E;margin:10px 0 4px;}
+  .btns{display:flex;flex-direction:column;gap:10px;margin-top:14px;}
+  a.btn{
+    display:block;text-decoration:none;font-weight:700;font-size:14px;
+    padding:13px 18px;border-radius:14px;transition:transform .12s ease;
+  }
+  a.btn:active{transform:scale(.98)}
+  .btn-main{background:#C68B59;color:#FFFDF9;box-shadow:0 8px 20px rgba(198,139,89,.28);}
+  .btn-sub{background:#FFFDF9;color:#5D4736;border:1.5px solid rgba(198,139,89,.45);}
+  .note{margin-top:22px;font-size:12px;color:#937963;line-height:1.6;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">♥ OUR 2026 ALBUM ♥</div>
+    <h1>2026년 621구역<br>추억 앨범</h1>
+    <p class="sub">함께 웃고, 함께 걷고, 함께 기도한 한 해.<br>잔잔하고 경쾌한 왈츠에 담아 보았습니다.</p>
+
+    <div class="player">
+      <video controls playsinline preload="metadata" poster="poster.jpg" src="album.mp4"></video>
+      <div class="meta">🎵 왈츠 인스트루멘탈 · 총 2분 47초 · 사진 43장</div>
+    </div>
+
+    <div class="btns">
+      <a class="btn btn-main" href="album.mp4" download="2026년_621구역_추억앨범.mp4">📥 추억 영상 저장하기 (mp4)</a>
+      <a class="btn btn-sub" href="../prayer-621/">🙏 2027년 621구역 기도제목 보러 가기</a>
+    </div>
+
+    <p class="note">사랑이 꽃피는 우리 621구역<br>2027년에도 주님 안에서 행복하세요 ♥</p>
+  </div>
+</body>
+</html>

@@ -6,8 +6,17 @@
     <description>경찰병원역 1번 출구·IT벤처타워에 있는 컴포즈커피 경찰병원점의 블로그입니다. 출근길 커피 이용 안내, 영업시간, 주차 지원, 메뉴 소식을 전합니다.</description>
     <language>ko</language>
     <atom:link href="https://jungwon9563.github.io/compose-police-hospital/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 09:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:30:00 +0900</lastBuildDate>
     <generator>build_rss.py</generator>
+    <item>
+      <title>컴포즈커피 경찰병원점 이용 체크리스트 — 주차 20분·패스오더 픽업·상황별 추천 조합</title>
+      <link>https://jungwon9563.github.io/compose-police-hospital/blog/police-hospital-visit-checklist-parking-passorder.html</link>
+      <guid isPermaLink="true">https://jungwon9563.github.io/compose-police-hospital/blog/police-hospital-visit-checklist-parking-passorder.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:30:00 +0900</pubDate>
+      <category>매장 이용 가이드</category>
+      <description>컴포즈커피 경찰병원점을 방문하기 전에 확인할 체크리스트입니다. 평일 06:30~17:00 영업·주말 휴무, 3,000원 구매 시 주차 20분 지원, 패스오더 픽업과 카카오톡 단체 주문 문의 절차, 확인된 메뉴 가격 비교표, 상황별 추천 조합, 자주 묻는 질문 8가지를 한 번에 정리했습니다.</description>
+      <enclosure url="https://jungwon9563.github.io/compose-police-hospital/images/exterior-bench.jpg" type="image/jpeg" length="128045" />
+    </item>
     <item>
       <title>컴포즈커피 일본 1호점 신주쿠 본점 개점 — 24시간 영업·아메리카노 250엔·경찰병원점 메뉴 비교</title>
       <link>https://jungwon9563.github.io/compose-police-hospital/blog/compose-japan-shinjuku-store-2026.html</link>

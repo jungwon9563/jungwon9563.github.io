@@ -1,8 +1,27 @@
 {
   "site": "컴포즈커피 경찰병원점",
   "baseUrl": "https://jungwon9563.github.io/compose-police-hospital/",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "posts": [
+    {
+      "slug": "police-hospital-visit-checklist-parking-passorder",
+      "path": "blog/police-hospital-visit-checklist-parking-passorder.html",
+      "title": "컴포즈커피 경찰병원점 이용 체크리스트 — 주차 20분·패스오더 픽업·상황별 추천 조합",
+      "category": "매장 이용 가이드",
+      "date": "2026-12-29",
+      "excerpt": "컴포즈커피 경찰병원점을 방문하기 전에 확인할 체크리스트입니다. 평일 06:30~17:00 영업·주말 휴무, 3,000원 구매 시 주차 20분 지원, 패스오더 픽업과 카카오톡 단체 주문 문의 절차, 확인된 메뉴 가격 비교표, 상황별 추천 조합, 자주 묻는 질문 8가지를 한 번에 정리했습니다.",
+      "image": "images/exterior-bench.jpg",
+      "imageAlt": "벤치와 노란 메뉴 간판이 보이는 컴포즈커피 경찰병원점 외관",
+      "tags": [
+        "컴포즈커피 경찰병원점 주차",
+        "경찰병원역 카페 주차",
+        "컴포즈커피 패스오더",
+        "컴포즈커피 단체주문",
+        "컴포즈커피 경찰병원점 메뉴 가격",
+        "IT벤처타워 카페",
+        "컴포즈커피 경찰병원점"
+      ]
+    },
     {
       "slug": "compose-japan-shinjuku-store-2026",
       "path": "blog/compose-japan-shinjuku-store-2026.html",

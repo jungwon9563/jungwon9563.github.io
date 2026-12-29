@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>621구역 · 2027년 기도제목</title>
+<meta name="description" content="621구역 2027년 기도제목 — 함께 기도해 주세요">
+<meta property="og:title" content="621구역 · 2027년 기도제목">
+<meta property="og:description" content="우리의 기도를 주님께 올려드립니다">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jungwon9563.github.io/prayer-621/">
+<meta property="og:image" content="https://jungwon9563.github.io/prayer-621/poster_cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#FBF7EE; --cream:#F3ECDD; --ink:#1B3A2F; --gold:#7E6329; --gold-soft:#C9A961; --muted:#5C574B;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:linear-gradient(180deg,#0E1622 0%, #1B2A3A 45%, #0E1622 100%);
+    color:var(--ivory);
+    font-family:'Nanum Myeongjo', 'Noto Serif KR', serif;
+    min-height:100vh;
+    padding:28px 18px 56px;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .top{text-align:center; margin-bottom:22px;}
+  .label{
+    font-family:'Gowun Dodum', 'Nanum Gothic', sans-serif;
+    font-size:14px; letter-spacing:.28em; color:var(--gold-soft);
+    margin-bottom:10px;
+  }
+  h1{
+    font-size:30px; font-weight:800; letter-spacing:.06em; line-height:1.35; color:var(--ivory);
+  }
+  .sub{
+    margin-top:12px; font-size:15px; color:#D9CFBA;
+  }
+  .orn{width:92px; height:1px; background:var(--gold-soft); margin:18px auto 0; position:relative;}
+  .orn::after{content:''; position:absolute; left:50%; top:50%; width:7px; height:7px; background:var(--gold-soft); transform:translate(-50%,-50%) rotate(45deg);}
+  .tabs{
+    display:flex; gap:10px; width:100%; max-width:440px; margin:20px auto 14px;
+  }
+  .tab{
+    flex:1; padding:13px 8px; border-radius:14px; border:1.5px solid var(--gold-soft);
+    background:transparent; color:var(--ivory); font-family:'Gowun Dodum', sans-serif;
+    font-size:15px; letter-spacing:.02em; cursor:pointer; transition:.2s;
+  }
+  .tab.active{background:linear-gradient(180deg,#FFFDF9 0%, #F3ECDD 100%); color:var(--ink); border-color:var(--gold); font-weight:700;}
+  .player{
+    width:100%; max-width:440px; aspect-ratio:9/16; border-radius:18px; overflow:hidden;
+    box-shadow:0 14px 40px rgba(0,0,0,.45); border:1.5px solid var(--gold-soft);
+    background:#0b1220;
+  }
+  .player video{width:100%; height:100%; display:none; background:#0b1220;}
+  .player video.show{display:block;}
+  .caption{margin-top:14px; font-family:'Gowun Dodum', sans-serif; font-size:13.5px; color:#CFC5AE; text-align:center; line-height:1.6;}
+  .foot{
+    margin-top:28px; text-align:center; font-family:'Gowun Dodum', sans-serif; font-size:13px; color:#B7AC95; line-height:1.8;
+  }
+  .foot b{color:var(--gold-soft); font-weight:400;}
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="label">621구역</div>
+    <h1>2027년 기도제목</h1>
+    <div class="sub">우리의 기도를 주님께 올려드립니다</div>
+    <div class="orn"></div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" id="tabVoiced" onclick="show('voiced')">🎙 나레이션과 함께</button>
+    <button class="tab" id="tabMusic" onclick="show('music')">🎹 찬양만</button>
+  </div>
+
+  <div class="player">
+    <video id="vVoiced" class="show" controls playsinline preload="metadata" poster="poster_cover.jpg">
+      <source src="voiced.mp4" type="video/mp4">
+    </video>
+    <video id="vMusic" controls playsinline preload="metadata" poster="poster_cover.jpg">
+      <source src="music.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="caption">천천히 읽으며 함께 기도해 주세요</div>
+
+  <div class="foot">
+    621구역 · 2027년 기도제목<br>
+    <b>김정숙 권사 · 이상숙 집사 · 김정원 · 안연경 집사 · 홍경숙 집사 · 조희순 권사 · 한상희 권사</b>
+  </div>
+
+<script>
+function show(kind){
+  var v = document.getElementById('vVoiced'), m = document.getElementById('vMusic');
+  var tv = document.getElementById('tabVoiced'), tm = document.getElementById('tabMusic');
+  if(kind === 'voiced'){
+    m.pause(); v.classList.add('show'); m.classList.remove('show');
+    tv.classList.add('active'); tm.classList.remove('active');
+  } else {
+    v.pause(); m.classList.add('show'); v.classList.remove('show');
+    tm.classList.add('active'); tv.classList.remove('active');
+  }
+}
+</script>
+</body>
+</html>

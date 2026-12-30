@@ -1,8 +1,27 @@
 {
   "site": "컴포즈커피 경찰병원점",
   "baseUrl": "https://jungwon9563.github.io/compose-police-hospital/",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "posts": [
+    {
+      "slug": "yearend-newyear-calendar-police-hospital-2027",
+      "path": "blog/yearend-newyear-calendar-police-hospital-2027.html",
+      "title": "컴포즈커피 경찰병원점 연말·새해 일정 캘린더 — 12/30 아샷추 옵션 시작·12/31 세트 할인 마감·1/5 생딸기 출시",
+      "category": "시즌 소식",
+      "date": "2026-12-30",
+      "excerpt": "컴포즈커피 경찰병원점의 2026년 연말·2027년 새해 일정을 날짜별로 정리했습니다. 12월 30일 아샷추 디카페인·제로슈가 옵션 시작, 12월 31일 옐로우 홀리데이 세트 500원 할인 마감, 1월 1일 신정 공휴일 안내, 1월 5일 생딸기 신메뉴 7종 출시와 1월 18일까지 14온스 200원 할인까지 한눈에 확인하세요.",
+      "image": "images/lemon-water.jpg",
+      "imageAlt": "노란 받침 위 유리 물병에 담긴 레몬물이 놓인 컴포즈커피 경찰병원점 매장 한쪽",
+      "tags": [
+        "컴포즈커피 경찰병원점 연말",
+        "컴포즈커피 옐로우 홀리데이",
+        "아샷추 디카페인",
+        "컴포즈커피 생딸기 출시일",
+        "컴포즈커피 1월 신메뉴",
+        "경찰병원역 카페",
+        "컴포즈커피 경찰병원점"
+      ]
+    },
     {
       "slug": "police-hospital-visit-checklist-parking-passorder",
       "path": "blog/police-hospital-visit-checklist-parking-passorder.html",

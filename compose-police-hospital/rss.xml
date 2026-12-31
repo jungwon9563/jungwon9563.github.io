@@ -6,8 +6,17 @@
     <description>경찰병원역 1번 출구·IT벤처타워에 있는 컴포즈커피 경찰병원점의 블로그입니다. 출근길 커피 이용 안내, 영업시간, 주차 지원, 메뉴 소식을 전합니다.</description>
     <language>ko</language>
     <atom:link href="https://jungwon9563.github.io/compose-police-hospital/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 09:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:30:00 +0900</lastBuildDate>
     <generator>build_rss.py</generator>
+    <item>
+      <title>컴포즈커피 경찰병원점 단체 주문 가이드 — 카카오톡 오픈채팅 문의 절차·주문 예시·픽업·주차</title>
+      <link>https://jungwon9563.github.io/compose-police-hospital/blog/office-group-order-guide-police-hospital.html</link>
+      <guid isPermaLink="true">https://jungwon9563.github.io/compose-police-hospital/blog/office-group-order-guide-police-hospital.html</guid>
+      <pubDate>Thu, 31 Dec 2026 09:30:00 +0900</pubDate>
+      <category>매장 이용 가이드</category>
+      <description>컴포즈커피 경찰병원점에 사무실 단체 커피 주문을 문의하는 방법을 정리했습니다. 카카오톡 오픈채팅·전화 문의 절차, 문의 메시지에 담을 5가지, 확인된 매장 메뉴판 가격 기준 단체 주문 계산 예시, 픽업 동선과 주차 20분 지원, 체크리스트와 자주 묻는 질문 8가지까지 한눈에 확인하세요.</description>
+      <enclosure url="https://jungwon9563.github.io/compose-police-hospital/images/counter-menu.jpg" type="image/jpeg" length="378148" />
+    </item>
     <item>
       <title>컴포즈커피 경찰병원점 연말·새해 일정 캘린더 — 12/30 아샷추 옵션 시작·12/31 세트 할인 마감·1/5 생딸기 출시</title>
       <link>https://jungwon9563.github.io/compose-police-hospital/blog/yearend-newyear-calendar-police-hospital-2027.html</link>

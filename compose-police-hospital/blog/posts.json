@@ -1,8 +1,27 @@
 {
   "site": "컴포즈커피 경찰병원점",
   "baseUrl": "https://jungwon9563.github.io/compose-police-hospital/",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "posts": [
+    {
+      "slug": "passorder-pickup-faq-police-hospital",
+      "path": "blog/passorder-pickup-faq-police-hospital.html",
+      "title": "컴포즈커피 경찰병원점 패스오더 픽업 자주 헷갈리는 점 8가지 — 미리 주문부터 카운터 수령·주차까지",
+      "category": "매장 이용 가이드",
+      "date": "2027-01-01",
+      "excerpt": "컴포즈커피 경찰병원점에서 패스오더로 미리 주문하고 픽업할 때 자주 헷갈리는 점 8가지를 정리했습니다. 주문 3단계와 카운터 수령 방법, 배달 주문이 아니라는 점, 디카페인·아샷추·시즌 메뉴 옵션 확인, 주차 20분 지원과 함께 쓰는 법, 단체 주문은 카카오톡 문의, 픽업 전 체크리스트까지 한눈에 확인하세요.",
+      "image": "images/interior-wide.jpg",
+      "imageAlt": "카운터와 메뉴판, 노란 벽면이 보이는 컴포즈커피 경찰병원점 매장 내부 — 패스오더 주문은 카운터에서 받아 가요",
+      "tags": [
+        "컴포즈커피 패스오더",
+        "패스오더 픽업",
+        "컴포즈커피 경찰병원점",
+        "경찰병원역 카페",
+        "IT벤처타워 카페",
+        "컴포즈커피 경찰병원점 주차",
+        "컴포즈커피 경찰병원점 패스오더"
+      ]
+    },
     {
       "slug": "office-group-order-guide-police-hospital",
       "path": "blog/office-group-order-guide-police-hospital.html",

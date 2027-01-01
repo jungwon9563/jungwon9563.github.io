@@ -6,8 +6,17 @@
     <description>경찰병원역 1번 출구·IT벤처타워에 있는 컴포즈커피 경찰병원점의 블로그입니다. 출근길 커피 이용 안내, 영업시간, 주차 지원, 메뉴 소식을 전합니다.</description>
     <language>ko</language>
     <atom:link href="https://jungwon9563.github.io/compose-police-hospital/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 09:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:30:00 +0900</lastBuildDate>
     <generator>build_rss.py</generator>
+    <item>
+      <title>컴포즈커피 경찰병원점 패스오더 픽업 자주 헷갈리는 점 8가지 — 미리 주문부터 카운터 수령·주차까지</title>
+      <link>https://jungwon9563.github.io/compose-police-hospital/blog/passorder-pickup-faq-police-hospital.html</link>
+      <guid isPermaLink="true">https://jungwon9563.github.io/compose-police-hospital/blog/passorder-pickup-faq-police-hospital.html</guid>
+      <pubDate>Fri, 01 Jan 2027 09:30:00 +0900</pubDate>
+      <category>매장 이용 가이드</category>
+      <description>컴포즈커피 경찰병원점에서 패스오더로 미리 주문하고 픽업할 때 자주 헷갈리는 점 8가지를 정리했습니다. 주문 3단계와 카운터 수령 방법, 배달 주문이 아니라는 점, 디카페인·아샷추·시즌 메뉴 옵션 확인, 주차 20분 지원과 함께 쓰는 법, 단체 주문은 카카오톡 문의, 픽업 전 체크리스트까지 한눈에 확인하세요.</description>
+      <enclosure url="https://jungwon9563.github.io/compose-police-hospital/images/interior-wide.jpg" type="image/jpeg" length="362008" />
+    </item>
     <item>
       <title>컴포즈커피 경찰병원점 단체 주문 가이드 — 카카오톡 오픈채팅 문의 절차·주문 예시·픽업·주차</title>
       <link>https://jungwon9563.github.io/compose-police-hospital/blog/office-group-order-guide-police-hospital.html</link>

@@ -6,8 +6,17 @@
     <description>경찰병원역 1번 출구·IT벤처타워에 있는 컴포즈커피 경찰병원점의 블로그입니다. 출근길 커피 이용 안내, 영업시간, 주차 지원, 메뉴 소식을 전합니다.</description>
     <language>ko</language>
     <atom:link href="https://jungwon9563.github.io/compose-police-hospital/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 09:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:30:00 +0900</lastBuildDate>
     <generator>build_rss.py</generator>
+    <item>
+      <title>컴포즈커피 생딸기 신메뉴 공식 발표 — 직영점 한정·세트 할인·주문 방법까지 (경찰병원점 확인 포인트)</title>
+      <link>https://jungwon9563.github.io/compose-police-hospital/blog/strawberry-official-announcement-police-hospital-2027.html</link>
+      <guid isPermaLink="true">https://jungwon9563.github.io/compose-police-hospital/blog/strawberry-official-announcement-police-hospital-2027.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:30:00 +0900</pubDate>
+      <category>메뉴 소식</category>
+      <description>컴포즈커피가 2027년 1월 1일 생딸기 겨울 신메뉴 7종을 공식 발표했습니다. 1월 5일 출시, 14온스 3,800원·20온스 4,700원, 1월 18일까지 14온스 200원 할인(3,600원), 직영점 한정 메뉴와 생딸기모찌슈크림바움쿠헨+아메리카노 세트 할인, 매장·키오스크·자사 앱·배달앱 주문 방법과 경찰병원점 방문 전 확인 포인트를 정리했습니다.</description>
+      <enclosure url="https://jungwon9563.github.io/compose-police-hospital/images/dessert-showcase.jpg" type="image/jpeg" length="53749" />
+    </item>
     <item>
       <title>컴포즈커피 경찰병원점 패스오더 픽업 자주 헷갈리는 점 8가지 — 미리 주문부터 카운터 수령·주차까지</title>
       <link>https://jungwon9563.github.io/compose-police-hospital/blog/passorder-pickup-faq-police-hospital.html</link>

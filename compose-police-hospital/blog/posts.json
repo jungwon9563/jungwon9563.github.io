@@ -1,8 +1,27 @@
 {
   "site": "컴포즈커피 경찰병원점",
   "baseUrl": "https://jungwon9563.github.io/compose-police-hospital/",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "posts": [
+    {
+      "slug": "strawberry-official-announcement-police-hospital-2027",
+      "path": "blog/strawberry-official-announcement-police-hospital-2027.html",
+      "title": "컴포즈커피 생딸기 신메뉴 공식 발표 — 직영점 한정·세트 할인·주문 방법까지 (경찰병원점 확인 포인트)",
+      "category": "메뉴 소식",
+      "date": "2027-01-02",
+      "excerpt": "컴포즈커피가 2027년 1월 1일 생딸기 겨울 신메뉴 7종을 공식 발표했습니다. 1월 5일 출시, 14온스 3,800원·20온스 4,700원, 1월 18일까지 14온스 200원 할인(3,600원), 직영점 한정 메뉴와 생딸기모찌슈크림바움쿠헨+아메리카노 세트 할인, 매장·키오스크·자사 앱·배달앱 주문 방법과 경찰병원점 방문 전 확인 포인트를 정리했습니다.",
+      "image": "images/dessert-showcase.jpg",
+      "imageAlt": "붕어빵, 소금빵, 고구마빵, 샌드위치 등이 진열된 컴포즈커피 경찰병원점 디저트 쇼케이스 — 생딸기 신메뉴는 매장별 취급 여부가 달라요",
+      "tags": [
+        "컴포즈커피 생딸기",
+        "생딸기 신메뉴",
+        "생딸기요거트젤라또케이크와플",
+        "생딸기모찌슈크림바움쿠헨",
+        "돼지바딸기프라페",
+        "컴포즈커피 1월 5일",
+        "컴포즈커피 경찰병원점"
+      ]
+    },
     {
       "slug": "passorder-pickup-faq-police-hospital",
       "path": "blog/passorder-pickup-faq-police-hospital.html",
